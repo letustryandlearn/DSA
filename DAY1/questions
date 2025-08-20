@@ -1,0 +1,461 @@
+1. Longest Substring Without Repeating Characters
+	•	Difficulty: Medium
+	•	Expectations: Use sliding window + HashSet/Map
+	•	Bonus: Write it thread-safe or parallel if asked
+	•	Leetcode: #3
+
+⸻
+
+2. Longest Palindromic Substring
+	•	Difficulty: Medium/Hard
+	•	Expectations: Expand-around-center or dynamic programming
+	•	Bonus: Explain time/space tradeoff
+	•	Leetcode: #5
+
+⸻
+
+3. Minimum Window Substring
+	•	Problem: Find the smallest substring that contains all characters of another string
+	•	Expectations: Sliding window + character frequency map
+	•	Leetcode: #76
+
+⸻
+
+4. Group Anagrams
+	•	Expectations: Use Map<String, List> with sorted string as key
+	•	Performance: Understand tradeoffs between sorting and counting
+	•	Leetcode: #49
+
+⸻
+
+5. String Compression
+	•	Problem: Compress string like "aabcccccaaa" → "a2b1c5a3"
+	•	Expectations: In-place manipulation with char[]
+	•	Leetcode: #443
+
+⸻
+
+6. Valid Parentheses
+	•	Problem: Check if brackets are balanced ((), [], {})
+	•	Expectations: Stack-based implementation
+	•	Bonus: Extend to custom DSL syntax
+	•	Leetcode: #20
+
+⸻
+
+7. Word Break Problem
+	•	Problem: Check if a string can be segmented using dictionary words
+	•	Expectations: Use Trie or DP
+	•	Leetcode: #139
+
+⸻
+
+8. Zigzag Conversion
+	•	Problem: Convert string to zigzag pattern on given rows
+	•	Expectations: Code cleanly, simulate row-wise
+	•	Leetcode: #6
+
+⸻
+
+9. Isomorphic Strings
+	•	Problem: Two strings are isomorphic if characters can be mapped one-to-one
+	•	Expectations: Two hash maps and edge-case handling
+	•	Leetcode: #205
+
+⸻
+
+10. Custom String Comparator or Sorting
+	•	Problem: Sort strings by frequency, or custom rules (e.g., dictionary order, locale-aware)
+	•	Expectations: Implement Comparator<String> or Collator usage
+	•	Bonus: Unicode/Locale-based sorting for i18n support
+
+
+
+✅ 1. Detect and Remove Cycle in a Linked List
+	•	Detect Cycle: LeetCode 141 – Linked List Cycle
+	•	Remove Cycle: Not directly on LeetCode, but extension of 141
+	•	Approach: Floyd’s Cycle Detection + finding start of the loop
+
+⸻
+
+✅ 2. Reverse a Linked List
+	•	LeetCode 206 – Reverse Linked List
+	•	Follow-up: LeetCode 92 – Reverse Linked List II
+	•	Variants: Iterative and recursive
+
+⸻
+
+✅ 3. Merge Two Sorted Linked Lists
+	•	LeetCode 21 – Merge Two Sorted Lists
+	•	In-place preferred for experienced roles
+
+⸻
+
+✅ 4. Find the Middle of the Linked List
+	•	LeetCode 876 – Middle of the Linked List
+
+⸻
+
+
+
+
+
+
+
+
+✅ 5. Check if Linked List is Palindrome
+	•	LeetCode 234 – Palindrome Linked List
+
+⸻
+
+✅ 6. Intersection Point of Two Linked Lists
+	•	LeetCode 160 – Intersection of Two Linked Lists
+
+⸻
+
+✅ 7. Remove N-th Node from End of List
+	•	LeetCode 19 – Remove Nth Node From End of List
+
+⸻
+
+✅ 8. Flatten a Multilevel Doubly Linked List
+	•	LeetCode 430 – Flatten a Multilevel Doubly Linked List
+
+⸻
+
+✅ 9. Add Two Numbers Represented by Linked Lists
+	•	LeetCode 2 – Add Two Numbers (digits in reverse order)
+	•	LeetCode 445 – Add Two Numbers II (digits in forward order)
+
+⸻
+
+✅ 10. Copy a Linked List with Random Pointer
+	•	LeetCode 138 – Copy List with Random Pointer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🔹 1. Two Sum
+	•	Problem: Find indices of the two numbers that add up to a target.
+	•	Concepts: HashMap, time optimization
+	•	LeetCode: 1. Two Sum
+
+⸻
+
+🔹 2. Maximum Subarray Sum (Kadane’s Algorithm)
+	•	Problem: Find the contiguous subarray with the maximum sum.
+	•	Concepts: Dynamic Programming, Greedy
+	•	LeetCode: 53. Maximum Subarray
+
+⸻
+
+
+
+
+
+
+
+🔹 3. Container With Most Water
+	•	Problem: Find the container that can hold the most water.
+	•	Concepts: Two Pointers
+	•	LeetCode: 11. Container With Most Water
+
+⸻
+
+
+🔹 4. Trapping Rain Water
+	•	Problem: Calculate how much water can be trapped.
+	•	Concepts: Two Pointers, Prefix/Suffix arrays
+	•	LeetCode: 42. Trapping Rain Water
+
+⸻
+
+
+🔹 5. Merge Intervals
+	•	Problem: Merge overlapping intervals.
+	•	Concepts: Sorting, Greedy
+	•	LeetCode: 56. Merge Intervals
+
+⸻
+
+🔹 6. Product of Array Except Self
+	•	Problem: Return an array where each element is the product of all other elements.
+	•	Concepts: Prefix, Suffix arrays, no division
+	•	LeetCode: 238. Product of Array Except Self
+
+⸻
+
+
+
+🔹 7. Find Duplicate Number (Floyd’s Cycle)
+	•	Problem: Find duplicate in array where only one duplicate exists.
+	•	Concepts: Binary Search, Floyd’s Cycle Detection
+	•	LeetCode: 287. Find the Duplicate Number
+
+⸻
+
+
+
+
+🔹 8. Missing Number
+	•	Problem: Find the missing number from range 0 to n.
+	•	Concepts: Math (Sum formula), XOR
+	•	LeetCode: 268. Missing Number
+
+⸻
+
+
+
+
+🔹 9. Longest Consecutive Sequence
+	•	Problem: Find length of the longest consecutive sequence.
+	•	Concepts: HashSet, Sorting
+	•	LeetCode: 128. Longest Consecutive Sequence
+
+⸻
+
+
+
+🔹 10. Sort Colors (Dutch National Flag Problem)
+	•	Problem: Sort array of 0s, 1s, and 2s.
+	•	Concepts: Three Pointers
+	•	LeetCode: 75. Sort Colors
+
+⸻
+
+🔹 11. Rotate Image (90° Matrix Rotation)
+	•	Problem: Rotate a matrix clockwise.
+	•	Concepts: Matrix, Transpose
+	•	LeetCode: 48. Rotate Image
+
+⸻
+
+
+
+🔹 12. Sliding Window Maximum
+	•	Problem: Get max value in each window of size k.
+	•	Concepts: Deque, Monotonic Queue
+	•	LeetCode: 239. Sliding Window Maximum
+
+⸻
+
+
+
+
+🔹 13. Subarray Sum Equals K
+	•	Problem: Count subarrays with a given sum.
+	•	Concepts: HashMap, Prefix Sum
+	•	LeetCode: 560. Subarray Sum Equals K
+
+⸻
+
+
+
+🔹 14. Spiral Matrix
+	•	Problem: Traverse matrix in spiral order.
+	•	Concepts: Layered traversal
+	•	LeetCode: 54. Spiral Matrix
+
+⸻
+
+🔹 15. Median of Two Sorted Arrays
+	•	Problem: Find median of two sorted arrays in O(log(min(m,n))) time.
+	•	Concepts: Binary Search
+	•	LeetCode: 4. Median of Two Sorted Arrays
+
+
+
+[1,1,1,0,2]    k=2
+
+1
+---
+
+prefixSumCount
+----         		sum=1
+0,1
+
+1,1
+
+2,
+
+2
+---
+
+count=1
+
+
+
+
+
+
+
+	class Solution {
+    public int subarraySum(int[] nums, int k) {
+        int count = 0, sum = 0;
+        Map<Integer, Integer> prefixSumCount = new HashMap<>();
+
+        prefixSumCount.put(0, 1); // For subarrays that start from index 0
+
+        for (int num : nums) {
+            sum += num;
+
+            if (prefixSumCount.containsKey(sum - k)) {
+                count += prefixSumCount.get(sum - k);
+            }
+
+            prefixSumCount.put(sum, prefixSumCount.getOrDefault(sum, 0) + 1);
+        }
+
+        return count;
+    }
+}
+
+
+Here are top LeetCode problems on Tree Data Structures curated specifically for senior developers (like 14+ years experience) — ranging from foundational to system-design-level depth.
+
+⸻
+
+
+
+
+🔹 Hard – Problem Solving + Optimization
+	11.	124. Binary Tree Maximum Path Sum
+	12.	297. Serialize and Deserialize Binary Tree
+	13.	236. Lowest Common Ancestor of a Binary Tree
+	14.	2246. Longest Path With Different Adjacent Characters
+	15.	968. Binary Tree Cameras
+Classic dynamic programming + tree traversal combo.
+
+⸻
+
+🔹 Advanced / System-Level Problems
+	16.	863. All Nodes Distance K in Binary Tree
+	17.	742. Closest Leaf in a Binary Tree
+	18.	428. Serialize and Deserialize N-ary Tree
+	19.	652. Find Duplicate Subtrees
+	20.	199. Binary Tree Right Side View
+
+⸻
+
+🔹 Bonus: Trie-Based
+	21.	208. Implement Trie (Prefix Tree)
+	22.	212. Word Search II
+	23.	472. Concatenated Words
+
+⸻
+
+🧠 Interview Use Case Problems (Tree + Real Systems)
+	24.	117. Populating Next Right Pointers in Each Node II
+	25.	865. Smallest Subtree with all the Deepest Nodes
+	26.	1038. Binary Search Tree to Greater Sum Tree
+
+⸻
+
+✅ Pro Tip for a 14-Year Experience Profile:
+
+Focus on:
+	•	Clean recursive reasoning
+	•	Space/time optimization
+	•	Designing generic APIs for custom trees
+	•	Serializing trees (useful in distributed systems)
+	•	Tree + graph hybrids (e.g., for organization, roles, categories)
+
+⸻
+
+Let me know if you want:
+	•	A topic-wise roadmap to cover these
+	•	A mock interview based on tree problems
+	•	A cheatsheet or code templates for recursion/DFS/BFS
+
+I’m happy to tailor the content.
+
+
+
+
+
+
+
+
+1. 94. Binary Tree Inorder Traversal
+	•	Iterative and recursive
+	•	Common warm-up question
+
+⸻
+
+2. 104. Maximum Depth of Binary Tree
+	•	Simple recursion, often followed up with more depth-based problems
+
+⸻
+
+3. 110. Balanced Binary Tree
+	•	Introduces bottom-up DFS pattern
+
+⸻
+
+4. 98. Validate Binary Search Tree
+	•	Fundamental BST property check, often twisted into follow-ups
+
+⸻
+
+5. 226. Invert Binary Tree
+	•	Simple but classic — famously asked by Google
+
+⸻
+
+6. 105. Construct Binary Tree from Preorder and Inorder Traversal
+	•	Frequently asked at Amazon and Google
+	•	Requires recursion + hashmap optimization
+
+⸻
+
+7. 236. Lowest Common Ancestor of a Binary Tree
+	•	Must-know problem — used in systems like Git branching or org charts
+
+⸻
+
+8. 124. Binary Tree Maximum Path Sum
+	•	Hard-level; tests recursive state carrying
+	•	High signal for seniority
+
+⸻
+
+9. 297. Serialize and Deserialize Binary Tree
+	•	Very popular for system design/infra roles
+	•	Expect to discuss design decisions: delimiter, null markers, etc.
+
+⸻
+
+10. 102. Binary Tree Level Order Traversal
+	•	BFS using queue — often used as a stepping stone to zigzag, right view, etc.
+
+⸻
+
+🔁 Also Frequently Asked as Follow-Ups
+	•	543. Diameter of Binary Tree
+	•	199. Binary Tree Right Side View
+	•	116/117. Populating Next Right Pointers
+	•	230. Kth Smallest Element in a BST
+
+
+
+
+
+
+
+
+
+
+
+
+
+
